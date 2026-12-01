@@ -19,7 +19,7 @@ repos:
         args: [--strict]
 
   - repo: https://github.com/norwoodj/helm-docs
-    rev: 37d3055fece566105cf8cff7c17b7b2355a01677 # frozen: v1.14.2
+    rev: c270fa8e03a51f4c3229d517806bbd520a04ec1a # frozen: v1.15.0
     hooks:
       - id: helm-docs-built
         args: [--chart-search-root=charts]
