@@ -2,7 +2,7 @@ apiVersion: v2
 name: qui
 description: qui, a fast, modern web interface for managing multiple qBittorrent instances
 type: application
-version: 0.6.0
+version: 0.7.0
 # renovate: datasource=docker depName=ghcr.io/autobrr/qui
 appVersion: v1.37.0
 kubeVersion: ">=1.31.0-0"
@@ -21,7 +21,7 @@ keywords:
 dependencies:
   - name: common
     repository: oci://ghcr.io/bjw-s-labs/helm
-    version: 5.3.0
+    version: 5.4.0
 annotations:
   artifacthub.io/license: Apache-2.0
   artifacthub.io/category: integration-delivery
